@@ -1,0 +1,37 @@
+
+TO DO
+
+-castling, en pasant
+-pawn promotion
+-rotate board depending on current color's turn
+-display captured pieces
+-keep track of turn count
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+"""
+        if self.color == "W" and c == 0:
+            if board.grid[r+1][c+1].color == "B":
+                moves.append((r+1,c+1))
+        if self.color == "W" and c == 7:
+            if board.grid[r+1][c-1].color == "B":
+                moves.append((r+1,c-1))
+        if self.color == "B" and c == 0:
+            if board.grid[r-1][c+1].color == "W":
+                moves.append((r-1,c+1))
+        if self.color == "B" and c == 7:
+            if board.grid[r-1][c-1].color == "W":
+                moves.append((r-1,c-1))
+        """
